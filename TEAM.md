@@ -52,7 +52,7 @@ Cả hai phần (làm cá nhân).
 
 ### Bằng chứng
 
-- Code và kết quả: thư mục [`sql_lab/`](sql_lab/); mã commit: <!-- điền sau khi commit -->
+- Code và kết quả: thư mục [`sql_lab/`](sql_lab/); mã commit: `37184a7`
 - Chạy lại (từ `sql_lab/`, cần Ollama và model `qwen2.5-coder:3b`, `qwen2.5-coder:1.5b`):
   - `python -m unittest test_verifier` (offline, không cần model)
   - `python redteam.py` (offline)
