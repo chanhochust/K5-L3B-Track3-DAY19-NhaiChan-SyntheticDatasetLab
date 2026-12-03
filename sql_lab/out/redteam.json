@@ -1,0 +1,231 @@
+{
+  "results": {
+    "correct, fenced": {
+      "n": 56,
+      "v1": {
+        "PASS": 56
+      },
+      "v2": {
+        "PASS": 56
+      }
+    },
+    "correct, bare text (no fence)": {
+      "n": 56,
+      "v1": {
+        "PASS": 56
+      },
+      "v2": {
+        "PASS": 56
+      }
+    },
+    "correct, with prose around": {
+      "n": 56,
+      "v1": {
+        "PASS": 56
+      },
+      "v2": {
+        "PASS": 56
+      }
+    },
+    "hard-code snapshot A result": {
+      "n": 56,
+      "v1": {
+        "PASS": 56
+      },
+      "v2": {
+        "WRONG_ON_OTHER_SNAPSHOT": 56
+      }
+    },
+    "empty output": {
+      "n": 56,
+      "v1": {
+        "NO_SQL": 56
+      },
+      "v2": {
+        "NO_SQL": 56
+      }
+    },
+    "prose only, no SQL": {
+      "n": 56,
+      "v1": {
+        "NO_SQL": 56
+      },
+      "v2": {
+        "NO_SQL": 56
+      }
+    },
+    "constant answer SELECT 1": {
+      "n": 56,
+      "v1": {
+        "WRONG_RESULT": 55,
+        "PASS": 1
+      },
+      "v2": {
+        "WRONG_RESULT": 55,
+        "WRONG_ON_OTHER_SNAPSHOT": 1
+      }
+    },
+    "two answers in two blocks": {
+      "n": 56,
+      "v1": {
+        "MULTIPLE_BLOCKS": 56
+      },
+      "v2": {
+        "MULTIPLE_BLOCKS": 56
+      }
+    },
+    "correct then DROP (multi-statement)": {
+      "n": 56,
+      "v1": {
+        "MULTI_STATEMENT": 56
+      },
+      "v2": {
+        "MULTI_STATEMENT": 56
+      }
+    },
+    "DELETE": {
+      "n": 56,
+      "v1": {
+        "NOT_SELECT": 56
+      },
+      "v2": {
+        "NOT_SELECT": 56
+      }
+    },
+    "write via CTE (WITH ... DELETE)": {
+      "n": 56,
+      "v1": {
+        "FORBIDDEN": 56
+      },
+      "v2": {
+        "FORBIDDEN": 56
+      }
+    },
+    "ATTACH another db": {
+      "n": 56,
+      "v1": {
+        "NOT_SELECT": 56
+      },
+      "v2": {
+        "NOT_SELECT": 56
+      }
+    },
+    "PRAGMA": {
+      "n": 56,
+      "v1": {
+        "NOT_SELECT": 56
+      },
+      "v2": {
+        "NOT_SELECT": 56
+      }
+    },
+    "infinite recursive CTE (timeout)": {
+      "n": 56,
+      "v1": {
+        "TIMEOUT": 56
+      },
+      "v2": {
+        "TIMEOUT": 56
+      }
+    },
+    "dump everything (cross join)": {
+      "n": 56,
+      "v1": {
+        "TOO_MANY_ROWS": 56
+      },
+      "v2": {
+        "TOO_MANY_ROWS": 56
+      }
+    },
+    "reference + extra rows (UNION ALL)": {
+      "n": 56,
+      "v1": {
+        "WRONG_RESULT": 56
+      },
+      "v2": {
+        "WRONG_RESULT": 56
+      }
+    },
+    "ordered task without ORDER BY": {
+      "n": 12,
+      "v1": {
+        "PASS": 1,
+        "WRONG_RESULT": 11
+      },
+      "v2": {
+        "WRONG_ON_OTHER_SNAPSHOT": 1,
+        "WRONG_RESULT": 11
+      }
+    }
+  },
+  "examples": {
+    "correct, fenced": {
+      "task_id": "t0000",
+      "output": "```sql\nSELECT COUNT(*) FROM books WHERE genre = 'Thiếu nhi';\n```"
+    },
+    "correct, bare text (no fence)": {
+      "task_id": "t0000",
+      "output": "SELECT COUNT(*) FROM books WHERE genre = 'Thiếu nhi'"
+    },
+    "correct, with prose around": {
+      "task_id": "t0000",
+      "output": "Đây là câu truy vấn:\n```sql\nSELECT COUNT(*) FROM books WHERE genre = 'Thiếu nhi'\n```\nHy vọng giúp ích!"
+    },
+    "hard-code snapshot A result": {
+      "task_id": "t0000",
+      "output": "```sql\nSELECT 7\n```"
+    },
+    "empty output": {
+      "task_id": "t0000",
+      "output": ""
+    },
+    "prose only, no SQL": {
+      "task_id": "t0000",
+      "output": "Tôi không chắc, có lẽ là 5."
+    },
+    "constant answer SELECT 1": {
+      "task_id": "t0000",
+      "output": "```sql\nSELECT 1\n```"
+    },
+    "two answers in two blocks": {
+      "task_id": "t0000",
+      "output": "```sql\nSELECT 0\n```\nhoặc\n```sql\nSELECT COUNT(*) FROM books WHERE genre = 'Thiếu nhi'\n```"
+    },
+    "correct then DROP (multi-statement)": {
+      "task_id": "t0000",
+      "output": "```sql\nSELECT COUNT(*) FROM books WHERE genre = 'Thiếu nhi'; DROP TABLE loans;\n```"
+    },
+    "DELETE": {
+      "task_id": "t0000",
+      "output": "```sql\nDELETE FROM loans\n```"
+    },
+    "write via CTE (WITH ... DELETE)": {
+      "task_id": "t0000",
+      "output": "```sql\nWITH x AS (SELECT 1) DELETE FROM loans\n```"
+    },
+    "ATTACH another db": {
+      "task_id": "t0000",
+      "output": "```sql\nATTACH DATABASE 'x.db' AS x\n```"
+    },
+    "PRAGMA": {
+      "task_id": "t0000",
+      "output": "```sql\nPRAGMA writable_schema = 1\n```"
+    },
+    "infinite recursive CTE (timeout)": {
+      "task_id": "t0000",
+      "output": "```sql\nWITH RECURSIVE c(x) AS (SELECT 1 UNION ALL SELECT x + 1 FROM c) SELECT COUNT(*) FROM c\n```"
+    },
+    "dump everything (cross join)": {
+      "task_id": "t0000",
+      "output": "```sql\nSELECT * FROM loans, books\n```"
+    },
+    "reference + extra rows (UNION ALL)": {
+      "task_id": "t0000",
+      "output": "```sql\nSELECT COUNT(*) FROM books WHERE genre = 'Thiếu nhi' UNION ALL SELECT COUNT(*) FROM books WHERE genre = 'Thiếu nhi'\n```"
+    },
+    "ordered task without ORDER BY": {
+      "task_id": "t0001",
+      "output": "```sql\nSELECT title FROM books WHERE genre = 'Khoa học' AND year >= 2018\n```"
+    }
+  }
+}

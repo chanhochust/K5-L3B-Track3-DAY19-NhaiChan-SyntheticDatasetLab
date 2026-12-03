@@ -1,0 +1,253 @@
+{
+  "qwen2.5-coder:1.5b": {
+    "runs": 224,
+    "tasks": 56,
+    "call_errors": 0,
+    "pass": 105,
+    "fail": 119,
+    "pass_rate": 0.469,
+    "kept_after_dedupe": 68,
+    "tasks_with_any_pass": 37,
+    "tasks_mixed_pass_fail": 19,
+    "tasks_all_pass": 18,
+    "tasks_all_fail": 19,
+    "fail_reasons": {
+      "WRONG_RESULT": 67,
+      "SQL_ERROR": 48,
+      "WRONG_ON_OTHER_SNAPSHOT": 4
+    },
+    "by_level": {
+      "L1": {
+        "runs": 48,
+        "pass": 44,
+        "pass_rate": 0.917
+      },
+      "L2": {
+        "runs": 64,
+        "pass": 46,
+        "pass_rate": 0.719
+      },
+      "L3": {
+        "runs": 48,
+        "pass": 11,
+        "pass_rate": 0.229
+      },
+      "L4": {
+        "runs": 64,
+        "pass": 4,
+        "pass_rate": 0.062
+      }
+    },
+    "by_template": {
+      "avg_loans_per_member_city": {
+        "level": 4,
+        "runs": 16,
+        "pass": 0,
+        "pass_rate": 0.0
+      },
+      "books_by_author": {
+        "level": 2,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "copies_per_genre": {
+        "level": 2,
+        "runs": 16,
+        "pass": 11,
+        "pass_rate": 0.688
+      },
+      "count_genre": {
+        "level": 1,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "distinct_borrowers": {
+        "level": 3,
+        "runs": 16,
+        "pass": 3,
+        "pass_rate": 0.188
+      },
+      "late_returns": {
+        "level": 4,
+        "runs": 16,
+        "pass": 0,
+        "pass_rate": 0.0
+      },
+      "loans_city": {
+        "level": 2,
+        "runs": 16,
+        "pass": 3,
+        "pass_rate": 0.188
+      },
+      "loans_month": {
+        "level": 2,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "members_city_joined": {
+        "level": 1,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "never_borrowed_genre": {
+        "level": 4,
+        "runs": 16,
+        "pass": 0,
+        "pass_rate": 0.0
+      },
+      "titles_genre_year": {
+        "level": 1,
+        "runs": 16,
+        "pass": 12,
+        "pass_rate": 0.75
+      },
+      "top_authors": {
+        "level": 3,
+        "runs": 16,
+        "pass": 8,
+        "pass_rate": 0.5
+      },
+      "top_genre_city": {
+        "level": 3,
+        "runs": 16,
+        "pass": 0,
+        "pass_rate": 0.0
+      },
+      "unreturned_genre": {
+        "level": 4,
+        "runs": 16,
+        "pass": 4,
+        "pass_rate": 0.25
+      }
+    }
+  },
+  "qwen2.5-coder:3b": {
+    "runs": 224,
+    "tasks": 56,
+    "call_errors": 0,
+    "pass": 169,
+    "fail": 55,
+    "pass_rate": 0.754,
+    "kept_after_dedupe": 91,
+    "tasks_with_any_pass": 50,
+    "tasks_mixed_pass_fail": 17,
+    "tasks_all_pass": 33,
+    "tasks_all_fail": 6,
+    "fail_reasons": {
+      "WRONG_RESULT": 36,
+      "SQL_ERROR": 19
+    },
+    "by_level": {
+      "L1": {
+        "runs": 48,
+        "pass": 48,
+        "pass_rate": 1.0
+      },
+      "L2": {
+        "runs": 64,
+        "pass": 64,
+        "pass_rate": 1.0
+      },
+      "L3": {
+        "runs": 48,
+        "pass": 31,
+        "pass_rate": 0.646
+      },
+      "L4": {
+        "runs": 64,
+        "pass": 26,
+        "pass_rate": 0.406
+      }
+    },
+    "by_template": {
+      "avg_loans_per_member_city": {
+        "level": 4,
+        "runs": 16,
+        "pass": 12,
+        "pass_rate": 0.75
+      },
+      "books_by_author": {
+        "level": 2,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "copies_per_genre": {
+        "level": 2,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "count_genre": {
+        "level": 1,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "distinct_borrowers": {
+        "level": 3,
+        "runs": 16,
+        "pass": 15,
+        "pass_rate": 0.938
+      },
+      "late_returns": {
+        "level": 4,
+        "runs": 16,
+        "pass": 6,
+        "pass_rate": 0.375
+      },
+      "loans_city": {
+        "level": 2,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "loans_month": {
+        "level": 2,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "members_city_joined": {
+        "level": 1,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "never_borrowed_genre": {
+        "level": 4,
+        "runs": 16,
+        "pass": 0,
+        "pass_rate": 0.0
+      },
+      "titles_genre_year": {
+        "level": 1,
+        "runs": 16,
+        "pass": 16,
+        "pass_rate": 1.0
+      },
+      "top_authors": {
+        "level": 3,
+        "runs": 16,
+        "pass": 12,
+        "pass_rate": 0.75
+      },
+      "top_genre_city": {
+        "level": 3,
+        "runs": 16,
+        "pass": 4,
+        "pass_rate": 0.25
+      },
+      "unreturned_genre": {
+        "level": 4,
+        "runs": 16,
+        "pass": 8,
+        "pass_rate": 0.5
+      }
+    }
+  }
+}
